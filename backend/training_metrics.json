@@ -1,0 +1,12 @@
+{
+  "val_accuracy": 0.8949999809265137,
+  "train_accuracy": 0.9806666374206543,
+  "emociones": [
+    "anger",
+    "fear",
+    "joy",
+    "love",
+    "sad",
+    "suprise"
+  ]
+}
